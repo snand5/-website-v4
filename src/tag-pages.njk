@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.tagList
+  size: 1
+  alias: tag
+permalink: "/archive/tag/{{ tag | tagSlug }}/"
+eleventyComputed:
+  title: "{{ tag }}"
+eleventyExcludeFromCollections: true
+---
+
+{% from "macros/post-list-item.njk" import postListItem %}
+
+<h1>Tag: {{ tag }}</h1>
+<ol class="h-feed post-list">
+{% for post in collections[tag] | reverse %}
+    {{ postListItem(post, true) }}
+{% endfor %}
+</ol>

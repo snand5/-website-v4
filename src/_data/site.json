@@ -1,0 +1,16 @@
+{
+  "name": "My super cool website",
+  "url": "https://shavon.gg",
+  "domain": "shavon.gg",
+  "description": "Personal website and blog of Shavon Nand.",
+  "author": {
+    "name": "Shavon Nand",
+    "url": "https://shavon.gg"
+  },
+  "me": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/shavon-nand-a77185245/" },
+    { "label": "Letterboxd", "url": "https://letterboxd.com/SCN/" },
+    { "label": "GitHub", "url": "https://github.com/snand5" },
+    { "label": "YouTube", "url": "https://www.youtube.com/@shavon" }
+  ]
+}

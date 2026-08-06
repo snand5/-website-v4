@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+title: Sections
+permalink: "/archive/sections/"
+eleventyExcludeFromCollections: true
+---
+
+<h1>Sections</h1>
+<ul>
+{% for section in collections.sectionList %}
+    <li><a href="/archive/section/{{ section | slugify }}/">{{ section }}</a></li>
+{% endfor %}
+</ul>

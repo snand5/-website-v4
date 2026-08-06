@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+title: Archive
+eleventyExcludeFromCollections: true
+---
+
+{% from "macros/post-list-item.njk" import postListItem %}
+
+<h1>Archive</h1>
+{% for group in collections.archiveByYear %}
+<h2>{{ group.year }}</h2>
+<ol class="h-feed post-list">
+    {% for post in group.items %}
+    {{ postListItem(post, true) }}
+    {% endfor %}
+</ol>
+{% endfor %}

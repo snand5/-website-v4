@@ -1,0 +1,15 @@
+{% set pageMentions = webmentions | webmentionsForUrl(page.url | absoluteUrl(site.url)) %}
+{% if pageMentions.length %}
+<section aria-label="Webmentions">
+    <h2>Responses</h2>
+    <ul>
+        {% for mention in pageMentions %}
+        <li class="h-cite">
+            <span class="p-author h-card">{{ mention.author.name or "Someone" }}</span>
+            {% if mention.content %}<p class="p-content">{{ mention.content.text }}</p>{% endif %}
+            <a class="u-url" href="{{ mention.url }}">source</a>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endif %}

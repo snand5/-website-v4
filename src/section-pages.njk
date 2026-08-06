@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.sectionList
+  size: 1
+  alias: section
+permalink: "/archive/section/{{ section | slugify }}/"
+eleventyComputed:
+  title: "{{ section }}"
+eleventyExcludeFromCollections: true
+---
+
+{% from "macros/post-list-item.njk" import postListItem %}
+
+<h1>Section: {{ section }}</h1>
+<ol class="h-feed post-list">
+{% for post in collections.posts | reverse %}
+    {% if post.data.section == section %}
+    {{ postListItem(post) }}
+    {% endif %}
+{% endfor %}
+</ol>

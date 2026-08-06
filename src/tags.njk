@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+title: Tags
+permalink: "/archive/tags/"
+eleventyExcludeFromCollections: true
+---
+
+<h1>Tags</h1>
+<ul>
+{% for tag in collections.tagList %}
+    <li><a href="/archive/tag/{{ tag | tagSlug }}/">{{ tag }}</a> ({{ collections[tag].length }})</li>
+{% endfor %}
+</ul>

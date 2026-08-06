@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#ffffff">
+        <script>
+            (function () {
+                var stored = localStorage.getItem("theme");
+                if (stored === "light" || stored === "dark") {
+                    document.documentElement.dataset.theme = stored;
+                }
+            })();
+        </script>
+        <title>{{ title }} &middot; {{ site.name }}</title>
+        <link rel="icon" href="/assets/images/icons/favicon.ico" sizes="32x32">
+        <link rel="icon" href="/assets/images/icons/favicon-16x16.png" sizes="16x16" type="image/png">
+        <link rel="icon" href="/assets/images/icons/favicon-32x32.png" sizes="32x32" type="image/png">
+        <link rel="apple-touch-icon" href="/assets/images/icons/apple-touch-icon.png">
+        <link rel="manifest" href="/assets/site.webmanifest">
+        <link rel="stylesheet" href="/assets/css/style.css">
+        {% include "meta.njk" %}
+        <link rel="alternate" type="application/atom+xml" title="{{ site.name }}" href="/feed.xml">
+        <link rel="webmention" href="https://webmention.io/{{ site.domain }}/webmention">
+        <link rel="pingback" href="https://webmention.io/{{ site.domain }}/xmlrpc">
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <div class="page-wrapper">
+            <header class="site-header">
+                <div class="site-header-top">
+                    <p class="site-title">My super cool website</p>
+                    <button id="theme-toggle" type="button" class="theme-toggle">Theme</button>
+                </div>
+                {% set navItems = [
+                    { "href": "/", "label": "Home" },
+                    { "href": "/archive/sections/", "label": "Sections" },
+                    { "href": "/archive/tags/", "label": "Tags" },
+                    { "href": "/archive/", "label": "Archive" }
+                ] %}
+                <nav aria-label="Primary">
+                    <ul class="nav-links">
+                        {% for item in navItems %}
+                        <li><a href="{{ item.href }}"{% if page.url | isActivePath(item.href) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </nav>
+                <nav aria-label="Elsewhere">
+                    <ul class="nav-social">
+                        {% for link in site.me %}
+                        <li><a rel="me" href="{{ link.url }}">{{ link.label }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </nav>
+            </header>
+
+            <main id="main">
+                {{ content | safe }}
+            </main>
+
+            <footer>
+                This work is marked <a
+                    rel="license"
+                    href="https://creativecommons.org/publicdomain/zero/1.0/">CC0
+                    1.0</a><img
+                    src="https://mirrors.creativecommons.org/presskit/icons/cc.svg"
+                    alt
+                    width="16" height="16"
+                    loading="lazy"
+                    style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
+                    src="https://mirrors.creativecommons.org/presskit/icons/zero.svg"
+                    alt
+                    width="16" height="16"
+                    loading="lazy"
+                    style="max-width: 1em;max-height:1em;margin-left: .2em;">
+            </footer>
+        </div>
+        <script src="/assets/js/theme-toggle.js"></script>
+    </body>
+    </html>
