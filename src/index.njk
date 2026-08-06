@@ -4,8 +4,9 @@ title: Home
 ---
 
 {% from "macros/post-list-item.njk" import postListItem %}
+{% from "h-card.njk" import hCard with context %}
 
-<h1>I'm {% include "h-card.njk" %}</h1>
+<h1>I'm {{ hCard() }}</h1>
 
 <p>Hi!</p>
 

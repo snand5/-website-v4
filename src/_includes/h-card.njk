@@ -1,1 +1,1 @@
-<a class="h-card u-url p-name" href="{{ site.author.url }}"><img class="u-photo" src="/assets/images/avatar.jpeg" alt="" width="48" height="48">{{ site.author.name }}</a>
+{% macro hCard(extraClass="") %}<a class="h-card u-url p-name{{ ' ' + extraClass if extraClass }}" href="{{ site.author.url }}"><img class="u-photo" src="/assets/images/avatar.jpeg" alt="" width="48" height="48">{{ site.author.name }}</a>{% endmacro %}
