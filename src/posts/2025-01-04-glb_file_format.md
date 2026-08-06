@@ -16,8 +16,6 @@ The idea came from this video:
 
 <iframe src="https://www.youtube.com/embed/-opBifFfsMY" title="Generative AI is a Parasitic Cancer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
----
-
 Going through and using the search operators, we can see that the link for <https://www.khronos.org/Gltf>, which is the organization behind glTF, isn't on the first page of Google results. It only appears after using the `-ai` search operator to remove the AI Summary.
 
 ![Screenshots of Google's search results for 'glb file format' with different search operators, highlighting the links to 'glTF Overview - The Khronos Group Inc'](</assets/images/glb_file_format/glTF Overview - The Khronos Group Inc.png>)
@@ -33,8 +31,6 @@ The featured snippet also doesn't use the direct source <https://www.khronos.org
 ChatGPT-written articles have pushed out the actually useful results, and now Google is using those poorly written AI articles as sources for its AI Overview.
 
 ![Screenshot of Google's AI Summary from a Google search of 'glb file format'](</assets/images/glb_file_format/Screenshot 2025-01-04 065807.png>)
-
----
 
 Anyway, here's some information about the "glb file format."
 

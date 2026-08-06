@@ -1,4 +1,4 @@
-{% set pageMentions = webmentions | webmentionsForUrl(page.url | absoluteUrl(site.url)) %}
+{% set pageMentions = webmentions | webmentionsForUrl(page.url | absoluteUrl(site.url), site.domain) %}
 {% if pageMentions.length %}
 <section aria-label="Webmentions">
     <h2>Responses</h2>

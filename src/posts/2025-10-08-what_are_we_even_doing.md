@@ -71,12 +71,12 @@ I think that we need to treat AI as [normal technology](https://knightcolumbia.o
 
 ## Further Reading
 
-- [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](https://dl.acm.org/doi/pdf/10.1145/3442188.3445922)
-- [The Artificiality of Alignment](https://joinreboot.org/p/alignment)
-- [The Banal Evil of AI Safety](https://www.argmin.net/p/the-banal-evil-of-ai-safety)
-- [Artificial Intelligence as Sorcery](https://realizable.substack.com/p/artificial-intelligence-as-sorcery)
-- [Magical Thinking on AI](https://aiguide.substack.com/p/magical-thinking-on-ai)
-- [Far more authors use AI to write science papers than admit it, publisher reports](https://www.science.org/content/article/far-more-authors-use-ai-write-science-papers-admit-it-publisher-reports)
+- <a class="h-cite u-url p-name" href="https://dl.acm.org/doi/pdf/10.1145/3442188.3445922">On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?</a>
+- <a class="h-cite u-url p-name" href="https://joinreboot.org/p/alignment">The Artificiality of Alignment</a>
+- <a class="h-cite u-url p-name" href="https://www.argmin.net/p/the-banal-evil-of-ai-safety">The Banal Evil of AI Safety</a>
+- <a class="h-cite u-url p-name" href="https://realizable.substack.com/p/artificial-intelligence-as-sorcery">Artificial Intelligence as Sorcery</a>
+- <a class="h-cite u-url p-name" href="https://aiguide.substack.com/p/magical-thinking-on-ai">Magical Thinking on AI</a>
+- <a class="h-cite u-url p-name" href="https://www.science.org/content/article/far-more-authors-use-ai-write-science-papers-admit-it-publisher-reports">Far more authors use AI to write science papers than admit it, publisher reports</a>
 
 ## References
 

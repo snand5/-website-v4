@@ -27,6 +27,12 @@ export default function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("src/assets");
     eleventyConfig.addPassthroughCopy("src/CNAME");
     const md = markdownIt({ html: true }).use(markdownItFootnote);
+    // mark each footnote as an h-cite (https://indieweb.org/citation), without needing per-post markup
+    md.renderer.rules.footnote_open = (tokens, idx, options, env, slf) => {
+        let id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
+        if (tokens[idx].meta.subId > 0) id += `:${tokens[idx].meta.subId}`;
+        return `<li id="fn${id}" class="footnote-item h-cite">`;
+    };
     eleventyConfig.setLibrary("md", md);
 
     eleventyConfig.addPlugin(pluginRss);
@@ -40,8 +46,12 @@ export default function (eleventyConfig) {
     );
     eleventyConfig.addFilter("htmlDateString", (date) => date.toISOString());
 
-    eleventyConfig.addFilter("webmentionsForUrl", (mentions, url) =>
-        (mentions || []).filter((mention) => mention["wm-target"] === url)
+    // excludes same-domain mentions (e.g. this site's own tag/archive pages linking to a post) —
+    // those are real links, not visitor responses, and showing them as "Someone" is misleading
+    eleventyConfig.addFilter("webmentionsForUrl", (mentions, url, domain) =>
+        (mentions || []).filter(
+            (mention) => mention["wm-target"] === url && !(mention["wm-source"] || "").includes(domain)
+        )
     );
 
     // whether a nav item's href is the current page, for aria-current
