@@ -4,7 +4,7 @@ image: assets/images/glb_file_format/Screenshot 2025-01-04 065807.png
 alt: "Screenshot of Google's AI Summary from a Google search of 'glb file format'"
 caption: "Screenshot of Google's AI Summary from a Google search of 'glb file format'"
 date: 2025-01-04
-section: "Tech"
+section: "Technology"
 tags: ["ai", "search", "gltf"]
 ---
 

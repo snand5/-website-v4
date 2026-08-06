@@ -5,7 +5,7 @@ image: assets/images/what_are_we_even_doing/Screenshot 2025-10-08 at 18-05-46 Ch
 alt: "Screenshot of OpenAI's ChatGPT website on Desktop."
 caption: "Screenshot of OpenAI's ChatGPT website on Desktop."
 date: 2025-10-08
-section: "Tech"
+section: "Technology"
 tags: ["ai", "effective-altruism"]
 ---
 

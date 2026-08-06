@@ -2,8 +2,5 @@
 <li class="h-entry post-list-item">
     <time class="dt-published" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate }}</time>
     <a class="u-url p-name" href="{{ post.url }}">{{ post.data.title }}</a>
-    {%- if showSection and post.data.section %}
-    <a class="p-category" href="/archive/section/{{ post.data.section | slugify }}/">{{ post.data.section }}</a>
-    {%- endif %}
 </li>
 {% endmacro %}

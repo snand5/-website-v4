@@ -12,7 +12,7 @@ eleventyExcludeFromCollections: true
 
 {% from "macros/post-list-item.njk" import postListItem %}
 
-<h1>Section: {{ section }}</h1>
+<h1>{{ section }}</h1>
 <ol class="h-feed post-list">
 {% for post in collections.posts | reverse %}
     {% if post.data.section == section %}

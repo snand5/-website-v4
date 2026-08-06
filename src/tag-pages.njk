@@ -12,7 +12,7 @@ eleventyExcludeFromCollections: true
 
 {% from "macros/post-list-item.njk" import postListItem %}
 
-<h1>Tag: {{ tag }}</h1>
+<h1>Tagged: {{ tag }}</h1>
 <ol class="h-feed post-list">
 {% for post in collections[tag] | reverse %}
     {{ postListItem(post, true) }}
